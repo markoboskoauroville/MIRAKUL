@@ -1,4 +1,4 @@
-# From MANTRA_MANIFEST/workflows/cloudflare-pages.yml (project mirakul, folder site, no build step).
+# From MANTRA_MANIFEST/workflows/cloudflare-pages.yml (project mirakul, folder site, no build step). wrangler@3: v4 turns "pages project create" into a Worker.
 name: Deploy to Cloudflare Pages
 on:
   push:
@@ -26,13 +26,13 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npx --yes wrangler@4 pages project create mirakul --production-branch main || echo "project exists"
+        run: npx --yes wrangler@3 pages project create mirakul --production-branch main || echo "project exists"
       - name: Deploy
         if: steps.creds.outputs.ready == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npx --yes wrangler@4 pages deploy site --project-name mirakul --branch main
+        run: npx --yes wrangler@3 pages deploy site --project-name mirakul --branch main
       - name: Custom domain mirakul.markobosko.org (once)
         if: steps.creds.outputs.ready == 'true'
         env:
