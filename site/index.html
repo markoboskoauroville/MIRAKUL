@@ -32,6 +32,30 @@ aside{background:var(--box);border-radius:.6rem;padding:1rem 1.2rem;margin:1.4re
 aside p:last-child,aside ul:last-child{margin-bottom:0}
 .video{position:relative;aspect-ratio:16/9;margin:0 0 .8rem;background:var(--box);border-radius:.6rem;overflow:hidden}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player{background:var(--bg);padding:.4rem 0}
+.player .video{margin:0}
+.player .now{margin:.4rem 0 0;font:.85rem/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--soft)}
+@media (min-height:600px){.player{position:sticky;top:0;z-index:2;border-bottom:1px solid var(--line)}}
+.musicians{display:grid;gap:.6rem;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.4}
+.musician{border:1px solid var(--line);border-radius:.8rem;background:var(--box)}
+.musician summary{scroll-margin-top:calc(min(56vw,22.5rem) + 3.5rem)}
+.musician summary{display:grid;gap:.1rem;min-height:4.6rem;padding:.8rem 1rem;cursor:pointer;list-style:none;border-radius:.8rem}
+.musician summary::-webkit-details-marker{display:none}
+.who{font-size:1.2rem;font-weight:700}
+.role{font-size:.9rem;color:var(--soft)}
+.count{font-size:.85rem;font-weight:600;color:var(--acc)}
+.none .count{color:var(--soft);font-weight:400;font-style:italic}
+.musician[open]{border-color:var(--acc);border-width:2px}
+.inside{padding:0 .6rem .6rem}
+.inside ul{list-style:none;padding:0;margin:0}
+.inside li{margin:.5rem 0 0}
+.inside p{font-size:.9rem;margin:.6rem .4rem 0}
+.inside a.moment:not(.inline){display:grid;gap:.1rem;padding:.7rem .85rem;min-height:3.5rem;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:.6rem;text-decoration:none;font-size:.95rem}
+.inside a.moment b{font-size:1.15rem;color:var(--acc);font-variant-numeric:tabular-nums}
+.inside a.moment[aria-current]{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc)}
+.song,.tag{font-size:.82rem;color:var(--soft)}
+.tag.est{font-style:italic}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -40,8 +64,214 @@ aside p:last-child,aside ul:last-child{margin-bottom:0}
 <p class="meta">Složeno 30. studenoga 2026. iz javno dostupnih izvora i dokumentarca o snimanju. Popis je na dnu.</p>
 <aside><p><strong>Manu Chao ili Manu Katché?</strong> Riječ je o francuskom bubnjaru <strong>Manuu Katchéu</strong>. Nismo našli nijedan izvor koji Manua Chaoa povezuje s Gibonnijem.</p></aside>
 <nav aria-label="Sadržaj">
-<a href="#gosti">Tko je bio tu</a><a href="#kako">Kako ih je dobio</a><a href="#cijena">Cijena</a><a href="#koncerti">Koncerti</a><a href="#uzivali">Gdje su uživali</a><a href="#rezultat">Rezultat</a><a href="#poslije">Poslije</a><a href="#film">Iz dokumentarca</a><a href="#provjeriti">Provjeriti</a><a href="#izvori">Izvori</a>
+<a href="#koncert">Cijeli koncert</a><a href="#gosti">Tko je bio tu</a><a href="#kako">Kako ih je dobio</a><a href="#cijena">Cijena</a><a href="#koncerti">Koncerti</a><a href="#uzivali">Gdje su uživali</a><a href="#rezultat">Rezultat</a><a href="#poslije">Poslije</a><a href="#film">Iz dokumentarca</a><a href="#provjeriti">Provjeriti</a><a href="#izvori">Izvori</a>
 </nav>
+
+<section id="koncert">
+<h2>Cijeli koncert: Zagreb, 12. veljače 2003.</h2>
+<p>„ZG Mirakul Live”, Velika dvorana Doma sportova (HRT, 2003.), 1 sat i 29 minuta. Mjesto i datum pišu u <a class="moment inline" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=5308s" data-t="5308">odjavnoj špici</a>, kao i tko što svira.</p>
+<div class="player">
+<div class="video"><iframe id="koncert-video" src="https://www.youtube-nocookie.com/embed/klm9l0RBYmw?enablejsapi=1&amp;playsinline=1&amp;rel=0" title="Gibonni: ZG Mirakul Live, cijeli koncert" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p class="now" role="status" aria-live="polite">Dodirni glazbenika, zatim trenutak.</p>
+</div>
+<h3>Gosti</h3>
+<div class="musicians">
+<details class="musician" name="glazbenik">
+<summary><span class="who">Manu Katché</span><span class="role">bubnjevi</span><span class="count">1 trenutak</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=3683s" data-t="3683"><b>1:01:23</b><span class="song">prije pjesme „Tajna vještina“</span><span>Predstavljanje: Gibonni izgovara imena Katché, Levin i Stefanovski</span><span class="tag ok">potvrđeno: imena se čuju</span></a></li></ul>
+<p>U špici su potpisana dva bubnjara (Katché i Tonči Grabušić), pa kadrove za bubnjevima nismo pripisivali nijednome.</p>
+</div></details>
+<details class="musician" name="glazbenik">
+<summary><span class="who">Tony Levin</span><span class="role">bas, stick, „NB bas“</span><span class="count">4 trenutka</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=3255s" data-t="3255"><b>54:15</b><span class="song">prije „Posoljeni zrak i razlivena tinta“</span><span>Najava: „Tony Levin from Woodstock, USA“</span><span class="tag ok">potvrđeno: ime se čuje</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=3263s" data-t="3263"><b>54:23</b><span class="song">„Posoljeni zrak i razlivena tinta“</span><span>Na sticku, uz Gibonnija</span><span class="tag est">procijenjeno: u špici je jedini na sticku</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=3683s" data-t="3683"><b>1:01:23</b><span class="song">prije pjesme „Tajna vještina“</span><span>Predstavljanje: Gibonni izgovara imena Katché, Levin i Stefanovski</span><span class="tag ok">potvrđeno: imena se čuju</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=3743s" data-t="3743"><b>1:02:23</b><span class="song">„Tajna vještina“</span><span>Uspravni električni bas u krupnom planu</span><span class="tag est">procijenjeno: u špici je jedini na tom basu</span></a></li></ul>
+</div></details>
+<details class="musician" name="glazbenik">
+<summary><span class="who">Vlatko Stefanovski</span><span class="role">gitara</span><span class="count">1 trenutak</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=3683s" data-t="3683"><b>1:01:23</b><span class="song">prije pjesme „Tajna vještina“</span><span>Predstavljanje: Gibonni izgovara imena Katché, Levin i Stefanovski</span><span class="tag ok">potvrđeno: imena se čuju</span></a></li></ul>
+<p>Na pozornici je više gitarista, pa njegovo sviranje i sola nismo pripisivali po slici.</p>
+</div></details>
+<details class="musician" name="glazbenik">
+<summary><span class="who">Geoffrey Oryema</span><span class="role">vokal i kalimba, „Mirakul“</span><span class="count">4 trenutka</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=4026s" data-t="4026"><b>1:07:06</b><span class="song">„Mirakul“</span><span>Početak pjesme u kojoj gostuje</span><span class="tag ok">potvrđeno: naslov na ekranu i špica</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=4063s" data-t="4063"><b>1:07:43</b><span class="song">„Mirakul“</span><span>Gostujući pjevač za mikrofonom</span><span class="tag est">procijenjeno: uloga iz špice</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=4423s" data-t="4423"><b>1:13:43</b><span class="song">„Mirakul“</span><span>Kalimba</span><span class="tag est">procijenjeno: u špici je jedini na kalimbi</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=4495s" data-t="4495"><b>1:14:55</b><span class="song">„Mirakul“</span><span>Engleski stihovi („Something in my bones…“)</span><span class="tag est">procijenjeno: uloga iz špice</span></a></li></ul>
+</div></details>
+<details class="musician" name="glazbenik">
+<summary><span class="who">Oliver Dragojević</span><span class="role">vokal, „U ljubav vjere nemam“</span><span class="count">2 trenutka</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=2574s" data-t="2574"><b>42:54</b><span class="song">„U ljubav vjere nemam“</span><span>Početak dueta</span><span class="tag ok">potvrđeno: naslov na ekranu i špica</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=2599s" data-t="2599"><b>43:19</b><span class="song">„U ljubav vjere nemam“</span><span>Gostujuća pojava: drugi pjevač uz Gibonnija</span><span class="tag est">procijenjeno: uloga iz špice</span></a></li></ul>
+</div></details>
+<details class="musician" name="glazbenik">
+<summary><span class="who">Putokazi</span><span class="role">vokali, „Libar“</span><span class="count">2 trenutka</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=18s" data-t="18"><b>00:18</b><span class="song">„Libar“</span><span>Početak koncerta i pjesme u kojoj gostuju</span><span class="tag ok">potvrđeno: naslov na ekranu i špica</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=432s" data-t="432"><b>07:12</b><span class="song">poslije „Libra“</span><span>Gibonni: „Putokazi, molim vas aplauz…“</span><span class="tag ok">potvrđeno: ime se čuje</span></a></li></ul>
+</div></details>
+<details class="musician" name="glazbenik">
+<summary><span class="who">Divas</span><span class="role">vokali, „Činim pravu stvar“ i „Oprosti“</span><span class="count">3 trenutka</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=4555s" data-t="4555"><b>1:15:55</b><span class="song">„Činim pravu stvar“</span><span>Početak pjesme u kojoj gostuju</span><span class="tag ok">potvrđeno: naslov na ekranu i špica</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=4908s" data-t="4908"><b>1:21:48</b><span class="song">poslije „Činim pravu stvar“</span><span>Gibonni: „Hvala lijepo! Divas!“</span><span class="tag ok">potvrđeno: ime se čuje</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=4941s" data-t="4941"><b>1:22:21</b><span class="song">„Oprosti“</span><span>Početak druge pjesme s Divama</span><span class="tag ok">potvrđeno: naslov na ekranu i špica</span></a></li></ul>
+</div></details>
+<details class="musician" name="glazbenik">
+<summary><span class="who">Ricardo Luque</span><span class="role">vokal, „Tempera“ (pjevač sastava Cubismo)</span><span class="count">2 trenutka</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=1979s" data-t="1979"><b>32:59</b><span class="song">„Tempera“</span><span>Početak pjesme u kojoj gostuje</span><span class="tag ok">potvrđeno: naslov na ekranu i špica</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=2069s" data-t="2069"><b>34:29</b><span class="song">„Tempera“</span><span>Španjolski stihovi („A la proa de mi barca…“)</span><span class="tag est">procijenjeno: uloga iz špice</span></a></li></ul>
+</div></details>
+<details class="musician" name="glazbenik">
+<summary><span class="who">Josip Grah</span><span class="role">truba, „Tempera“</span><span class="count">2 trenutka</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=1993s" data-t="1993"><b>33:13</b><span class="song">„Tempera“</span><span>Truba u krupnom planu</span><span class="tag est">procijenjeno: u špici je jedini na trubi</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=2189s" data-t="2189"><b>36:29</b><span class="song">„Tempera“</span><span>Ponovno truba u prvom planu</span><span class="tag est">procijenjeno: u špici je jedini na trubi</span></a></li></ul>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Hrvoje Rupčić</span><span class="role">udaraljke, „Tempera“ (voditelj sastava Cubismo)</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Svira i drugi udaraljkaš (Matko Petrić), pa njegov kadar nismo pripisivali. <a class="moment inline" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=1979s" data-t="1979">„Tempera“ počinje na 32:59</a>.</p>
+</div></details>
+</div>
+<h3>Gibonni Band</h3>
+<div class="musicians">
+<details class="musician" name="glazbenik">
+<summary><span class="who">Marko Ramljak</span><span class="role">violina</span><span class="count">2 trenutka</span></summary>
+<div class="inside">
+<ul><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=880s" data-t="880"><b>14:40</b><span class="song">„Divlji cvit“</span><span>Violina uz Gibonnija</span><span class="tag est">procijenjeno: u špici je jedini na violini</span></a></li><li><a class="moment" href="https://www.youtube.com/watch?v=klm9l0RBYmw&amp;t=3550s" data-t="3550"><b>59:10</b><span class="song">„Posoljeni zrak i razlivena tinta“</span><span>Violina u prvom planu pri kraju pjesme</span><span class="tag est">procijenjeno: u špici je jedini na violini</span></a></li></ul>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Nikša Bratoš</span><span class="role">klavijature, akustična gitara, glazbeni producent</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Tonči Grabušić</span><span class="role">bubnjevi</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Matko Petrić</span><span class="role">udaraljke</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Marko Reljanović</span><span class="role">bas gitara</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Ilija Utrobičić</span><span class="role">električna gitara</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Damir Lipovšek</span><span class="role">električna gitara</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Edo Botrić</span><span class="role">klavijature</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Josip Andrić</span><span class="role">klavijature</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Gojko Tomljanović</span><span class="role">klavijature</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Teo Brajčić</span><span class="role">prateći vokal, tamburin</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Brankica Brodarić</span><span class="role">prateći vokal</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Daria Hodnik</span><span class="role">prateći vokal</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Ivana Čabraja</span><span class="role">prateći vokal</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Muc Softić</span><span class="role">prateći vokal</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+<details class="musician none" name="glazbenik">
+<summary><span class="who">Dragan Brnas</span><span class="role">prateći vokal</span><span class="count">trenutak nije potvrđen</span></summary>
+<div class="inside">
+<p>Potpisan(a) u odjavnoj špici. Provjerljiv vlastiti trenutak nismo našli.</p>
+</div></details>
+</div>
+<aside>
+<p><strong>Što znače oznake.</strong> <em>Potvrđeno</em>: ime se čuje s pozornice ili pjesmu pokazuje naslov na ekranu, a ulogu špica. <em>Procijenjeno</em>: zaključeno iz instrumenta ili uloge navedene u špici. Nikoga nismo prepoznavali po licu ni izgledu. Izgovorene riječi dolaze iz strojnog prijepisa; vremena su okvirna na nekoliko sekundi.</p>
+<p><strong>Pino Palladino, Gaetano Curreri, Miroslav Tadić i klapa Cambi</strong> s albuma ne navode se u špici ovog koncerta i nismo ih u njemu našli.</p>
+</aside>
+<p class="meta">Prikazuje se <a href="https://www.youtube.com/watch?v=klm9l0RBYmw">ova snimka na YouTubeu</a>. Postoji i <a href="https://www.youtube.com/watch?v=Wo0GYr-mqek">drugo postavljanje koncerta</a>, uz koje su popisani gosti i 15 pjesama.</p>
+</section>
+<script>
+(function () {
+  var frame = document.getElementById("koncert-video");
+  var now = document.querySelector("#koncert .now");
+  var player = null, ready = false, waiting = null;
+  window.onYouTubeIframeAPIReady = function () {
+    player = new YT.Player(frame, { events: { onReady: function () {
+      ready = true; window.koncertPlayer = player;
+      if (waiting !== null) { go(waiting); waiting = null; }
+    } } });
+  };
+  var api = document.createElement("script");
+  api.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(api);
+  function clock(t) {
+    var h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), x = t % 60;
+    return (h ? h + ":" : "") + (m < 10 ? "0" : "") + m + ":" + (x < 10 ? "0" : "") + x;
+  }
+  function go(t) { player.seekTo(t, true); player.playVideo(); }
+  var fallback = null;
+  document.getElementById("koncert").addEventListener("click", function (e) {
+    var a = e.target.closest("a.moment");
+    if (a) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      var t = Number(a.dataset.t);
+      document.querySelectorAll("#koncert a.moment").forEach(function (x) { x.removeAttribute("aria-current"); });
+      a.setAttribute("aria-current", "true");
+      now.textContent = "Skok na " + clock(t) + ". Ako ne krene, dodirni sliku.";
+      clearTimeout(fallback);
+      if (ready) go(t);
+      else {
+        waiting = t;
+        fallback = setTimeout(function () {
+          if (!ready) frame.src = frame.src.split("&start=")[0] + "&start=" + t + "&autoplay=1";
+        }, 3000);
+      }
+      var box = document.querySelector("#koncert .video").getBoundingClientRect();
+      if (box.top < 0 || box.bottom > window.innerHeight)
+        document.querySelector("#koncert .player").scrollIntoView({ block: "start" });
+      return;
+    }
+    var s = e.target.closest("summary");
+    if (s && !s.parentNode.open) {
+      document.querySelectorAll("#koncert details[open]").forEach(function (d) { d.open = false; });
+      var m = s.parentNode.querySelectorAll("li a.moment");
+      setTimeout(function () {
+        s.scrollIntoView({ block: "nearest" });
+        if (m.length === 1) m[0].click();
+      }, 0);
+    }
+  });
+})();
+</script>
 
 <h2 id="album">Album</h2>
 <p class="lead">Kad je 16. listopada 2001. Dallas Records objavio „Mirakul”, Zlatan Stipišić Gibonni iza sebe je imao oko dvije i pol godine rada i album na kojem uz domaće glazbenike sviraju i pjevaju ljudi poznati po suradnji sa Stingom, Peterom Gabrielom i Erikom Claptonom.</p>
@@ -162,10 +392,11 @@ aside p:last-child,aside ul:last-child{margin-bottom:0}
 <p class="meta">Sugovornik kojem ne znamo ime · <a href="https://www.youtube.com/watch?v=-KQQ1SCCrqA&amp;t=1603s">26:43</a></p>
 <h3>Čega u filmu nema</h3>
 <p>Prema prijepisu, film <strong>ne navodi koliko je album koštao, ne spominje sponzore, ne govori o smještaju ni obrocima i ne imenuje Palladina</strong>.</p>
-<p>Na YouTubeu postoji i <a href="https://www.youtube.com/watch?v=Wo0GYr-mqek">snimka s koncerta iz 2002.</a> (poznat nam je samo naslov).</p>
+<p>Snimka cijeloga zagrebačkog koncerta s popisom glazbenika nalazi se u odjeljku <a href="#koncert">Cijeli koncert</a>.</p>
 
 <h2 id="provjeriti">Što treba provjeriti prije objave</h2>
 <ul>
+<li>Vremena u odjeljku „Cijeli koncert” s oznakom „procijenjeno” nitko nije potvrdio osim po instrumentu ili ulozi iz špice.</li>
 <li>Dio „Iz dokumentarca” temelji se na automatskom, nelektoriranom prijepisu zvuka; imena govornika zaključena su, a ne potvrđena.</li>
 <li>Katchéovi citati viđeni su samo u isječku pretrage, jer stranica više ne radi.</li>
 <li>U engleskom intervjuu nije posve jasno čiji je menadžer bio posrednik, Stingov ili Katchéov.</li>
@@ -177,6 +408,8 @@ aside p:last-child,aside ul:last-child{margin-bottom:0}
 
 <h2 id="izvori">Izvori</h2>
 <ul>
+<li><a href="https://www.youtube.com/watch?v=klm9l0RBYmw">YouTube: ZG Mirakul Live, cijeli koncert (s odjavnom špicom)</a></li>
+<li><a href="https://www.novilist.hr/mozaik/25-godisnjica-djelovanja-benda-cubismo/">Novi list: 25 godina sastava Cubismo</a></li>
 <li><a href="https://rocknrolljournalist.com/2018/03/tony-levin-interview-2018.html">Rock’n’Roll Journalist: Tony Levin i Gibonni o suradnji</a></li>
 <li><a href="https://www.muzika.hr/gibonni-usluge-se-ne-smiju-vracati-kroz-muziku/">Muzika.hr: The Who i Palladino (intervju 2010.)</a></li>
 <li><a href="https://www.muzika.hr/albumi/gibonni-postavio-tesko-dokucive-standarde/">Muzika.hr: recenzija albuma</a></li>
